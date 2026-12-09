@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.Sopamagicaventuradeletras",
+        "sha256_cert_fingerprints": ["3D:6E:A9:78:36:10:14:64:5D:B3:AF:AF:3A:F3:86:36:87:3D:22:F4:E6:5F:B4:CD:81:BD:E2:49:52:F2:1A:EF"]
+      }
+    }]
